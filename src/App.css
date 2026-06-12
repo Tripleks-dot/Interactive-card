@@ -1,0 +1,71 @@
+.app {
+  color: black;
+  text-align: center;
+  padding: 20px;
+}
+.profile-card h2 {
+  color: black !important;
+}
+
+.profile-card {
+  width: 350px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: honeydew;
+}
+
+.profile-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-card textarea {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.profile-card button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.follow-btn {
+  background-color: blue;
+  color: white;
+}
+
+.following-btn {
+  background-color: gray;
+  color: white;
+}
+
+.modal {
+  position: fixed;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  padding: 25px;
+  border: 1px solid #333;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.modal button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+.announcements {
+  color: red;
+  padding: 15px 30px;
+  font-size: 18px;
+  background-color: azure;
+}
